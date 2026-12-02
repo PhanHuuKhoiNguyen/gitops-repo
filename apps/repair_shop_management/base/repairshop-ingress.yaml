@@ -1,0 +1,25 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: repairshop-ingress
+  namespace: microservice
+spec:
+  ingressClassName: traefik
+  rules:
+    - host: thangnguyen.id.vn      # đổi thành domain của bạn
+      http:
+        paths:
+          - path: /api
+            pathType: Prefix
+            backend:
+              service:
+                name: repairshop-backend-svc
+                port:
+                  number: 8080
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: repairshop-frontend-svc
+                port:
+                  number: 300

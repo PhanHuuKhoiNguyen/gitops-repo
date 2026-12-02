@@ -6,3 +6,4 @@ resources:
   - repairshop-configmap.yaml
   - repairshop-nodeport.yaml
   - repairshop-secret.yaml
+  - repairshop-ingress.yaml
