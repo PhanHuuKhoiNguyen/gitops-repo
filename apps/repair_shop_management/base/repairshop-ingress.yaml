@@ -22,4 +22,4 @@ spec:
               service:
                 name: repairshop-frontend-svc
                 port:
-                  number: 300
+                  number: 3000
