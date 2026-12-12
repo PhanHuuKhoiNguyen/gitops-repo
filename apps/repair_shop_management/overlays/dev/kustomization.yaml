@@ -6,9 +6,12 @@ resources:
 
 images:
   - name: phanhuukhoinguyen1205/repairshop-backend
-    newTag: 3.0.0
+    newName: habor.thangnguyen.id.vn/repair-shop-dev/repairshop-backend
+    newTag: 12122026_28e79ed_v5.0.8
   - name: phanhuukhoinguyen1205/repairshop-frontend
-    newTag: 5.0.11
+    newName: habor.thangnguyen.id.vn/repair-shop-dev/repairshop-frontend
+    newTag: 12122026_28e79ed_v5.0.19
+
 replicas:
   - name: repairshop-backend-deployment
-    count: 1
+    count: 11
