@@ -14,4 +14,4 @@ images:
 
 replicas:
   - name: repairshop-backend-deployment
-    count: 11
+    count: 1
