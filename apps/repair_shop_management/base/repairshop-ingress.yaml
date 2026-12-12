@@ -13,10 +13,17 @@ spec:
     - thangnguyen.id.vn
     secretName: thangnguyen-id-vn-tls
   rules:
-    - host: thangnguyen.id.vn      # đổi thành domain của bạn
+    - host: thangnguyen.id.vn
       http:
         paths:
           - path: /api
+            pathType: Prefix
+            backend:
+              service:
+                name: repairshop-backend-svc
+                port:
+                  number: 8080
+          - path: /ws
             pathType: Prefix
             backend:
               service:
