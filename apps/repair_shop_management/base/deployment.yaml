@@ -15,9 +15,11 @@ spec:
       labels:
         app: repairshop-backend
     spec:
+      imagePullSecrets:
+      - name: harbor-pull-secret
       containers:
       - name: repairshop-backend-container
-        image: phanhuukhoinguyen1205/repairshop-backend:3.0.0
+        image: habor.thangnguyen.id.vn/repair-shop-dev/repairshop-backend:12122026_28e79ed_v5.0.8
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 8080
@@ -71,9 +73,11 @@ spec:
       labels:
         app: repairshop-frontend
     spec:
+      imagePullSecrets:
+      - name: harbor-pull-secret
       containers:
       - name: repairshop-frontend-container
-        image: phanhuukhoinguyen1205/repairshop-frontend:3.0.0
+        image: habor.thangnguyen.id.vn/repair-shop-dev/repairshop-frontend:12122026_28e79ed_v5.0.19
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 3000
