@@ -13,6 +13,20 @@ spec:
     - namePattern: "dev-repairshop"
       images:
         - alias: frontend
-          imageName: phanhuukhoinguyen1205/repairshop-frontend
+          imageName: habor.thangnguyen.id.vn/repair-shop-dev/repairshop-frontend
           commonUpdateSettings:
-            updateStrategy: semver
+            updateStrategy: newest-build
+            allowTags: "regexp:^[0-9]{8}_[0-9a-f]+_v[0-9.]+$"
+            pullSecret: pullsecret:argocd/harbor-pull-secret
+          manifestTargets:
+            kustomize:
+              name: phanhuukhoinguyen1205/repairshop-frontend
+        - alias: backend
+          imageName: habor.thangnguyen.id.vn/repair-shop-dev/repairshop-backend
+          commonUpdateSettings:
+            updateStrategy: newest-build
+            allowTags: "regexp:^[0-9]{8}_[0-9a-f]+_v[0-9.]+$"
+            pullSecret: pullsecret:argocd/harbor-pull-secret
+          manifestTargets:
+            kustomize:
+              name: phanhuukhoinguyen1205/repairshop-backend
