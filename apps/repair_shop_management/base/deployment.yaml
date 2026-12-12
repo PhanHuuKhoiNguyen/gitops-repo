@@ -40,17 +40,15 @@ spec:
           tcpSocket:
             port: 8080
           periodSeconds: 10
-          failureThreshold: 18      
+          failureThreshold: 18
         readinessProbe:
-          httpGet:
-            path: /
+          tcpSocket:
             port: 8080
           periodSeconds: 10
           timeoutSeconds: 3
           failureThreshold: 6
         livenessProbe:
-          httpGet:
-            path: /
+          tcpSocket:
             port: 8080
           periodSeconds: 20
           timeoutSeconds: 3
