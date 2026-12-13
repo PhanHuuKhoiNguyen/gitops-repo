@@ -1,5 +1,10 @@
 deployment:
   kind: DaemonSet
+updateStrategy:
+  type: RollingUpdate
+  rollingUpdate:
+    maxSurge: 0
+    maxUnavailable: 1
 nodeSelector:
   node-role.kubernetes.io/worker: ""
 ports:
