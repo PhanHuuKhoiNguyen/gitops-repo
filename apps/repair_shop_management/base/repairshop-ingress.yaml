@@ -10,10 +10,10 @@ spec:
   ingressClassName: traefik
   tls:
   - hosts:
-    - thangnguyen.id.vn
-    secretName: thangnguyen-id-vn-tls
+    - phanhuukhoinguyen.id.vn
+    secretName: phanhuukhoinguyen-id-vn-tls
   rules:
-    - host: thangnguyen.id.vn
+    - host: phanhuukhoinguyen.id.vn
       http:
         paths:
           - path: /api
