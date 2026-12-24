@@ -6,10 +6,10 @@ resources:
 
 images:
   - name: phanhuukhoinguyen1205/repairshop-backend
-    newName: habor.thangnguyen.id.vn/repair-shop-dev/repairshop-backend
+    newName: harbor.phanhuukhoinguyen.id.vn/repair-shop-dev/repairshop-backend
     newTag: 13122026_7d3d557_v5.0.10
   - name: phanhuukhoinguyen1205/repairshop-frontend
-    newName: habor.thangnguyen.id.vn/repair-shop-dev/repairshop-frontend
+    newName: harbor.phanhuukhoinguyen/repair-shop-dev/repairshop-frontend
     newTag: 16122026_5cb3cf9_v5.0.28
 
 replicas:
