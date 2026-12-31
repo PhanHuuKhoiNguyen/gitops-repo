@@ -7,7 +7,7 @@ resources:
 images:
   - name: phanhuukhoinguyen1205/repairshop-backend
     newName: harbor.phanhuukhoinguyen.id.vn/repair-shop-dev/repairshop-backend
-    newTag: 24122026_85b9519_v5.0.18
+    newTag: 31122026_c2ec96b_v5.0.1
   - name: phanhuukhoinguyen1205/repairshop-frontend
     newName: harbor.phanhuukhoinguyen.id.vn/repair-shop-dev/repairshop-frontend
     newTag: 31122026_c2ec96b_v5.0.19
