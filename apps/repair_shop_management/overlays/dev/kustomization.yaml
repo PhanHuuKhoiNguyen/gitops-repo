@@ -10,7 +10,7 @@ images:
     newTag: 24122026_85b9519_v5.0.18
   - name: phanhuukhoinguyen1205/repairshop-frontend
     newName: harbor.phanhuukhoinguyen.id.vn/repair-shop-dev/repairshop-frontend
-    newTag: 24122026_85b9519_v5.0.33
+    newTag: 31122026_0dc6f08_v5.0.18
 
 replicas:
   - name: repairshop-backend-deployment
